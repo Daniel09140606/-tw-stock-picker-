@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-01T12:09+08:00",
-  "date": "2026-11-30",
+  "at": "2026-12-02T15:17+08:00",
+  "date": "2026-12-02",
   "sources": {
     "quotes_上市": {
       "ok": true,
-      "rows": 1395,
+      "rows": 1397,
       "keys": [
         "Date",
         "Code",
@@ -21,7 +21,7 @@
     },
     "quotes_上櫃": {
       "ok": true,
-      "rows": 13700,
+      "rows": 13704,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -44,8 +44,16 @@
       ]
     },
     "quote_dates": {
-      "上市": "2026-11-30",
-      "上櫃": "2026-11-30"
+      "上市": "2026-12-02",
+      "上櫃": "2026-12-02"
+    },
+    "fresh_上市": {
+      "ok": true,
+      "rows": 1380
+    },
+    "fresh_上櫃": {
+      "ok": true,
+      "rows": 4956
     },
     "valuation_上市": {
       "ok": true,
@@ -61,7 +69,7 @@
     },
     "valuation_上櫃": {
       "ok": true,
-      "rows": 896,
+      "rows": 897,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -153,7 +161,7 @@
     },
     "profile_上櫃": {
       "ok": true,
-      "rows": 899,
+      "rows": 900,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -190,12 +198,18 @@
       ]
     },
     "inst_上市": {
-      "ok": false,
-      "error": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261130&selectType=ALLBUT0999&response=json -> HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=40)"
+      "ok": true,
+      "rows": 0,
+      "cols": {
+        "fi": [],
+        "it": null,
+        "dl": null,
+        "t": null
+      }
     },
     "inst_上櫃": {
       "ok": true,
-      "rows": 906,
+      "rows": 894,
       "cols": {
         "fi": [
           10
@@ -398,7 +412,7 @@
     },
     "income_上櫃_ci": {
       "ok": true,
-      "rows": 892,
+      "rows": 893,
       "keys": [
         "Date",
         "Year",
@@ -589,19 +603,19 @@
     },
     "margin_上市": {
       "ok": true,
-      "rows": 1068
+      "rows": 0
     },
     "sbl_上市": {
       "ok": true,
-      "rows": 1318
+      "rows": 0
     },
     "margin_上櫃": {
-      "ok": false,
-      "error": "https://www.tpex.org.tw/web/stock/margin_trading/margin_balance/margin_bal_result.php?l=zh-tw&o=json&d=115/11/30 -> 520 Server Error: <none> for url: https://www.tpex.org.tw/web/stock/margin_trading/m"
+      "ok": true,
+      "rows": 0
     },
     "sbl_上櫃": {
       "ok": true,
-      "rows": 935
+      "rows": 0
     },
     "etf_basic_上市": {
       "ok": true,
