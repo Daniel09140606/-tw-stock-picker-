@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T20:02+08:00",
+  "at": "2026-12-04T00:00+08:00",
   "date": "2026-12-03",
   "sources": {
     "quotes_上市": {
@@ -602,19 +602,19 @@
     },
     "margin_上市": {
       "ok": true,
-      "rows": 0
+      "rows": 1069
     },
     "sbl_上市": {
       "ok": true,
-      "rows": 0
+      "rows": 1319
     },
     "margin_上櫃": {
       "ok": true,
-      "rows": 0
+      "rows": 925
     },
     "sbl_上櫃": {
       "ok": true,
-      "rows": 0
+      "rows": 936
     },
     "etf_basic_上市": {
       "ok": true,
