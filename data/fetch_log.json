@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-12T14:41+08:00",
-  "date": "2026-12-11",
+  "at": "2026-12-15T15:04+08:00",
+  "date": "2026-12-15",
   "sources": {
     "quotes_上市": {
       "ok": true,
-      "rows": 1399,
+      "rows": 1400,
       "keys": [
         "Date",
         "Code",
@@ -21,7 +21,7 @@
     },
     "quotes_上櫃": {
       "ok": true,
-      "rows": 13746,
+      "rows": 13771,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -44,12 +44,20 @@
       ]
     },
     "quote_dates": {
-      "上市": "2026-12-11",
-      "上櫃": "2026-12-11"
+      "上市": "2026-12-15",
+      "上櫃": "2026-12-15"
+    },
+    "fresh_上市": {
+      "ok": true,
+      "rows": 1380
+    },
+    "fresh_上櫃": {
+      "ok": true,
+      "rows": 4090
     },
     "valuation_上市": {
       "ok": true,
-      "rows": 1085,
+      "rows": 1086,
       "keys": [
         "Date",
         "Code",
@@ -74,7 +82,7 @@
     },
     "revenue_上市": {
       "ok": true,
-      "rows": 1075,
+      "rows": 1077,
       "keys": [
         "出表日期",
         "資料年月",
@@ -191,20 +199,17 @@
     },
     "inst_上市": {
       "ok": true,
-      "rows": 1361,
+      "rows": 0,
       "cols": {
-        "fi": [
-          4,
-          7
-        ],
-        "it": 10,
-        "dl": 11,
-        "t": 18
+        "fi": [],
+        "it": null,
+        "dl": null,
+        "t": null
       }
     },
     "inst_上櫃": {
       "ok": true,
-      "rows": 897,
+      "rows": 877,
       "cols": {
         "fi": [
           10
@@ -598,19 +603,19 @@
     },
     "margin_上市": {
       "ok": true,
-      "rows": 1069
+      "rows": 0
     },
     "sbl_上市": {
       "ok": true,
-      "rows": 1324
+      "rows": 0
     },
     "margin_上櫃": {
       "ok": true,
-      "rows": 926
+      "rows": 0
     },
     "sbl_上櫃": {
       "ok": true,
-      "rows": 936
+      "rows": 0
     },
     "etf_basic_上市": {
       "ok": true,
