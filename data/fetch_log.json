@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T18:57+08:00",
+  "at": "2026-12-16T12:35+08:00",
   "date": "2026-12-15",
   "sources": {
     "quotes_上市": {
@@ -47,10 +47,6 @@
       "上市": "2026-12-15",
       "上櫃": "2026-12-15"
     },
-    "fresh_上市": {
-      "ok": true,
-      "rows": 1380
-    },
     "valuation_上市": {
       "ok": true,
       "rows": 1086,
@@ -78,7 +74,7 @@
     },
     "revenue_上市": {
       "ok": true,
-      "rows": 1077,
+      "rows": 1082,
       "keys": [
         "出表日期",
         "資料年月",
@@ -195,7 +191,7 @@
     },
     "inst_上市": {
       "ok": true,
-      "rows": 1332,
+      "rows": 1335,
       "cols": {
         "fi": [
           4,
@@ -602,19 +598,19 @@
     },
     "margin_上市": {
       "ok": true,
-      "rows": 0
+      "rows": 1070
     },
     "sbl_上市": {
       "ok": true,
-      "rows": 0
+      "rows": 1325
     },
     "margin_上櫃": {
       "ok": true,
-      "rows": 0
+      "rows": 931
     },
     "sbl_上櫃": {
       "ok": true,
-      "rows": 0
+      "rows": 941
     },
     "etf_basic_上市": {
       "ok": true,
