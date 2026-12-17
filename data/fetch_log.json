@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-17T05:53+08:00",
-  "date": "2026-12-16",
+  "at": "2026-12-18T00:04+08:00",
+  "date": "2026-12-17",
   "sources": {
     "quotes_上市": {
       "ok": true,
@@ -21,7 +21,7 @@
     },
     "quotes_上櫃": {
       "ok": true,
-      "rows": 13766,
+      "rows": 13771,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -45,7 +45,7 @@
     },
     "quote_dates": {
       "上市": "2026-12-16",
-      "上櫃": "2026-12-16"
+      "上櫃": "2026-12-17"
     },
     "valuation_上市": {
       "ok": true,
@@ -61,7 +61,7 @@
     },
     "valuation_上櫃": {
       "ok": true,
-      "rows": 897,
+      "rows": 896,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -191,7 +191,7 @@
     },
     "inst_上市": {
       "ok": true,
-      "rows": 1356,
+      "rows": 1341,
       "cols": {
         "fi": [
           4,
@@ -204,7 +204,7 @@
     },
     "inst_上櫃": {
       "ok": true,
-      "rows": 893,
+      "rows": 887,
       "cols": {
         "fi": [
           10
