@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-18T02:34+08:00",
-  "date": "2026-12-17",
+  "at": "2026-12-18T23:57+08:00",
+  "date": "2026-12-18",
   "sources": {
     "quotes_上市": {
       "ok": true,
-      "rows": 1400,
+      "rows": 1401,
       "keys": [
         "Date",
         "Code",
@@ -21,7 +21,7 @@
     },
     "quotes_上櫃": {
       "ok": true,
-      "rows": 13771,
+      "rows": 13675,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -44,12 +44,16 @@
       ]
     },
     "quote_dates": {
-      "上市": "2026-12-16",
-      "上櫃": "2026-12-17"
+      "上市": "2026-12-18",
+      "上櫃": "2026-12-18"
+    },
+    "fresh_上市": {
+      "ok": true,
+      "rows": 1390
     },
     "valuation_上市": {
       "ok": true,
-      "rows": 1086,
+      "rows": 1087,
       "keys": [
         "Date",
         "Code",
@@ -61,7 +65,7 @@
     },
     "valuation_上櫃": {
       "ok": true,
-      "rows": 896,
+      "rows": 899,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -74,7 +78,7 @@
     },
     "revenue_上市": {
       "ok": true,
-      "rows": 1089,
+      "rows": 1090,
       "keys": [
         "出表日期",
         "資料年月",
@@ -114,7 +118,7 @@
     },
     "profile_上市": {
       "ok": true,
-      "rows": 1098,
+      "rows": 1099,
       "keys": [
         "出表日期",
         "公司代號",
@@ -153,7 +157,7 @@
     },
     "profile_上櫃": {
       "ok": true,
-      "rows": 900,
+      "rows": 903,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -191,7 +195,7 @@
     },
     "inst_上市": {
       "ok": true,
-      "rows": 1341,
+      "rows": 1355,
       "cols": {
         "fi": [
           4,
@@ -204,7 +208,7 @@
     },
     "inst_上櫃": {
       "ok": true,
-      "rows": 887,
+      "rows": 882,
       "cols": {
         "fi": [
           10
@@ -216,7 +220,7 @@
     },
     "income_上市_ci": {
       "ok": true,
-      "rows": 1053,
+      "rows": 1054,
       "keys": [
         "出表日期",
         "年度",
@@ -407,7 +411,7 @@
     },
     "income_上櫃_ci": {
       "ok": true,
-      "rows": 893,
+      "rows": 895,
       "keys": [
         "Date",
         "Year",
@@ -602,15 +606,15 @@
     },
     "sbl_上市": {
       "ok": true,
-      "rows": 1325
+      "rows": 1324
     },
     "margin_上櫃": {
       "ok": true,
-      "rows": 931
+      "rows": 930
     },
     "sbl_上櫃": {
       "ok": true,
-      "rows": 941
+      "rows": 940
     },
     "etf_basic_上市": {
       "ok": true,
