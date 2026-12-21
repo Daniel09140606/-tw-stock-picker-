@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-19T02:16+08:00",
-  "date": "2026-12-18",
+  "at": "2026-12-22T03:26+08:00",
+  "date": "2026-12-21",
   "sources": {
     "quotes_上市": {
       "ok": true,
-      "rows": 1401,
+      "rows": 1405,
       "keys": [
         "Date",
         "Code",
@@ -21,7 +21,7 @@
     },
     "quotes_上櫃": {
       "ok": true,
-      "rows": 13675,
+      "rows": 13694,
       "keys": [
         "Date",
         "SecuritiesCompanyCode",
@@ -44,12 +44,12 @@
       ]
     },
     "quote_dates": {
-      "上市": "2026-12-17",
-      "上櫃": "2026-12-18"
+      "上市": "2026-12-18",
+      "上櫃": "2026-12-21"
     },
     "valuation_上市": {
       "ok": true,
-      "rows": 1087,
+      "rows": 1091,
       "keys": [
         "Date",
         "Code",
@@ -114,7 +114,7 @@
     },
     "profile_上市": {
       "ok": true,
-      "rows": 1099,
+      "rows": 1102,
       "keys": [
         "出表日期",
         "公司代號",
@@ -191,7 +191,7 @@
     },
     "inst_上市": {
       "ok": true,
-      "rows": 1355,
+      "rows": 1360,
       "cols": {
         "fi": [
           4,
@@ -204,7 +204,7 @@
     },
     "inst_上櫃": {
       "ok": true,
-      "rows": 882,
+      "rows": 891,
       "cols": {
         "fi": [
           10
@@ -216,7 +216,7 @@
     },
     "income_上市_ci": {
       "ok": true,
-      "rows": 1054,
+      "rows": 1057,
       "keys": [
         "出表日期",
         "年度",
@@ -407,7 +407,7 @@
     },
     "income_上櫃_ci": {
       "ok": true,
-      "rows": 895,
+      "rows": 896,
       "keys": [
         "Date",
         "Year",
@@ -598,7 +598,7 @@
     },
     "margin_上市": {
       "ok": true,
-      "rows": 1070
+      "rows": 1069
     },
     "sbl_上市": {
       "ok": true,
@@ -614,7 +614,7 @@
     },
     "etf_basic_上市": {
       "ok": true,
-      "rows": 288,
+      "rows": 289,
       "keys": [
         "出表日期",
         "基金代號",
